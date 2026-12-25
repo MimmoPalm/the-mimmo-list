@@ -3,23 +3,23 @@
   "redirects": [
     {
       "source": "/napoli/",
-      "destination": "https://mimmopalmieri-com.vercel.app/napolilist",
-      "permanent": false
+      "destination": "https://mimmopalmieri.com/napolilist",
+      "permanent": true
     },
     {
       "source": "/napoli",
-      "destination": "https://mimmopalmieri-com.vercel.app/napolilist",
-      "permanent": false
+      "destination": "https://mimmopalmieri.com/napolilist",
+      "permanent": true
     },
     {
       "source": "/",
-      "destination": "https://mimmopalmieri-com.vercel.app/londonlist",
-      "permanent": false
+      "destination": "https://mimmopalmieri.com/londonlist",
+      "permanent": true
     },
     {
       "source": "/:path*",
-      "destination": "https://mimmopalmieri-com.vercel.app/londonlist",
-      "permanent": false
+      "destination": "https://mimmopalmieri.com/londonlist",
+      "permanent": true
     }
   ],
   "trailingSlash": false
